@@ -2,8 +2,32 @@ apiVersion: v1
 entries:
   fastgateway:
   - apiVersion: v2
+    appVersion: 0.7.0
+    created: "2027-01-01T15:34:04.539208+07:00"
+    description: A Helm chart for FastGateway - Kubernetes Gateway API Management
+      Platform
+    digest: 7b8de4d16003f78f51eb8a64f7208fe0b78f6942c3e217c183c42277f1b9a2f7
+    home: https://fastgateway.dev
+    icon: https://raw.githubusercontent.com/fastgateway-dev/helm-chart/main/fastgateway/logo.png
+    keywords:
+    - gateway
+    - kubernetes
+    - envoy
+    - api-management
+    maintainers:
+    - name: zufardhiyaulhaq
+    name: fastgateway
+    sources:
+    - https://github.com/fastgateway-dev/helm-chart
+    - https://github.com/fastgateway-dev/backend-v2
+    - https://github.com/fastgateway-dev/frontend-v2
+    type: application
+    urls:
+    - https://charts.fastgateway.dev/fastgateway-1.6.0.tgz
+    version: 1.6.0
+  - apiVersion: v2
     appVersion: 0.6.1
-    created: "2026-10-29T10:16:24.309002+07:00"
+    created: "2027-01-01T15:34:04.538482+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: 7eb55263ca8eea73602ef6c7488709b9a86c5f57ffe46f159609b98088c86fef
@@ -23,11 +47,11 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-1.5.1.tgz
+    - https://charts.fastgateway.dev/fastgateway-1.5.1.tgz
     version: 1.5.1
   - apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-10-29T10:16:24.308212+07:00"
+    created: "2027-01-01T15:34:04.535555+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: 39ea71fc986027f685cdc755a47fb03bfc4c6c57da8137e0949da6cedce5dea6
@@ -47,11 +71,11 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-1.5.0.tgz
+    - https://charts.fastgateway.dev/fastgateway-1.5.0.tgz
     version: 1.5.0
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-10-29T10:16:24.30145+07:00"
+    created: "2027-01-01T15:34:04.530652+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: 7fbb598344cffcd9a0447dff7036ef834a1fed9e5c6430e4e569104e6123c919
@@ -71,11 +95,11 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-1.4.0.tgz
+    - https://charts.fastgateway.dev/fastgateway-1.4.0.tgz
     version: 1.4.0
   - apiVersion: v2
     appVersion: 0.4.0
-    created: "2026-10-29T10:16:24.295658+07:00"
+    created: "2027-01-01T15:34:04.528978+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: 07dc659fcaa8d857f45d35eae19e871b26aad13e48324c141be0d3a9daf68142
@@ -95,11 +119,11 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-1.3.2.tgz
+    - https://charts.fastgateway.dev/fastgateway-1.3.2.tgz
     version: 1.3.2
   - apiVersion: v2
     appVersion: 0.4.0
-    created: "2026-10-29T10:16:24.290457+07:00"
+    created: "2027-01-01T15:34:04.528087+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: dd65b38517c5dfe6a765741ab38b6809adf72a5b1922be237c568f2d406ce0e2
@@ -119,11 +143,11 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-1.3.1.tgz
+    - https://charts.fastgateway.dev/fastgateway-1.3.1.tgz
     version: 1.3.1
   - apiVersion: v2
     appVersion: 0.4.0
-    created: "2026-10-29T10:16:24.283597+07:00"
+    created: "2027-01-01T15:34:04.52709+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: 9b0cb0caa2e863893b9477a806680ad5c33838783178f5f6985a0fd72680a3d1
@@ -143,11 +167,11 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-1.3.0.tgz
+    - https://charts.fastgateway.dev/fastgateway-1.3.0.tgz
     version: 1.3.0
   - apiVersion: v2
     appVersion: 0.3.0
-    created: "2026-10-29T10:16:24.278232+07:00"
+    created: "2027-01-01T15:34:04.526295+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: 399e2a9996cb72589a0e251423c50d678392d0238ab1c4481c784e5947d15232
@@ -167,11 +191,11 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-1.2.0.tgz
+    - https://charts.fastgateway.dev/fastgateway-1.2.0.tgz
     version: 1.2.0
   - apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-10-29T10:16:24.269029+07:00"
+    created: "2027-01-01T15:34:04.524286+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: 2933abb3a52b2b6734962f988d7fdcec6f181445af6c0ad847524e77d30954ef
@@ -191,11 +215,11 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-1.1.1.tgz
+    - https://charts.fastgateway.dev/fastgateway-1.1.1.tgz
     version: 1.1.1
   - apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-10-29T10:16:24.260051+07:00"
+    created: "2027-01-01T15:34:04.522644+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: 12d1d14432385dad7418de1c58eccbf81c700fa538be5703ea27fbec58609d4b
@@ -215,11 +239,11 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-1.1.0.tgz
+    - https://charts.fastgateway.dev/fastgateway-1.1.0.tgz
     version: 1.1.0
   - apiVersion: v2
     appVersion: 0.1.3
-    created: "2026-10-29T10:16:24.246934+07:00"
+    created: "2027-01-01T15:34:04.521854+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: ede42444bdfe2742684c037ebc30b5ced11e481a6a98a4077266d142779c9cdb
@@ -239,11 +263,11 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-1.0.6.tgz
+    - https://charts.fastgateway.dev/fastgateway-1.0.6.tgz
     version: 1.0.6
   - apiVersion: v2
     appVersion: 0.1.3
-    created: "2026-10-29T10:16:24.244402+07:00"
+    created: "2027-01-01T15:34:04.520701+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: cff5856e9343922bfde656ff16070dabdf25d216eb5993fd9aa529877c44d7de
@@ -263,11 +287,11 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-1.0.5.tgz
+    - https://charts.fastgateway.dev/fastgateway-1.0.5.tgz
     version: 1.0.5
   - apiVersion: v2
     appVersion: 0.1.3
-    created: "2026-10-29T10:16:24.240686+07:00"
+    created: "2027-01-01T15:34:04.519838+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: 6eab2ac108f8b266476b540efbf0a0943e639ae75cac5ee3c9b9c1e0065b9e69
@@ -287,11 +311,11 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-1.0.4.tgz
+    - https://charts.fastgateway.dev/fastgateway-1.0.4.tgz
     version: 1.0.4
   - apiVersion: v2
     appVersion: 0.1.2
-    created: "2026-10-29T10:16:24.23311+07:00"
+    created: "2027-01-01T15:34:04.519057+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: 284acc79ba3aa4a74e8c9fde80a6a0f5fc7e4ade1333b678aa58d72e2af6e93e
@@ -311,11 +335,11 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-1.0.3.tgz
+    - https://charts.fastgateway.dev/fastgateway-1.0.3.tgz
     version: 1.0.3
   - apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-10-29T10:16:24.227472+07:00"
+    created: "2027-01-01T15:34:04.517657+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: b6a728d232b796c3947f00017b9448747be64a7bba6c003f0fd73b6db54048d1
@@ -335,11 +359,11 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-1.0.2.tgz
+    - https://charts.fastgateway.dev/fastgateway-1.0.2.tgz
     version: 1.0.2
   - apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-10-29T10:16:24.221012+07:00"
+    created: "2027-01-01T15:34:04.516028+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: 21ee243811b8d484227f5018284ffedf0a564412fa152e9a84309bbdb30db274
@@ -359,11 +383,11 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-1.0.1.tgz
+    - https://charts.fastgateway.dev/fastgateway-1.0.1.tgz
     version: 1.0.1
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-10-29T10:16:24.211698+07:00"
+    created: "2027-01-01T15:34:04.514994+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: 9cb50ee36f8824b63c99e4ef9b21bb50f4657109b12c40ac41ceb95f3672f252
@@ -383,11 +407,11 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-1.0.0.tgz
+    - https://charts.fastgateway.dev/fastgateway-1.0.0.tgz
     version: 1.0.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-10-29T10:16:24.204856+07:00"
+    created: "2027-01-01T15:34:04.514081+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
       Platform
     digest: 0d3f24f7d77502d5181a232c2a19f1b194b2fe73e661855fe8a3da9824920dc9
@@ -407,6 +431,6 @@ entries:
     - https://github.com/fastgateway-dev/frontend-v2
     type: application
     urls:
-    - fastgateway-0.1.0.tgz
+    - https://charts.fastgateway.dev/fastgateway-0.1.0.tgz
     version: 0.1.0
-generated: "2026-10-29T10:16:24.19344+07:00"
+generated: "2027-01-01T15:34:04.512178+07:00"

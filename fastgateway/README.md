@@ -30,7 +30,7 @@ This Helm chart deploys the **FastGateway** platform — a Go backend ([`backend
 - Kubernetes 1.24+
 - Helm 3.0+
 - PostgreSQL database
-- Envoy Gateway installed in the cluster
+- Envoy Gateway 1.7–1.10 installed in the cluster (tested with Gateway API 1.4–1.6)
 
 ## Installation
 
@@ -127,7 +127,7 @@ The chart creates a ClusterRole with permissions for:
 | backend.containerSecurityContext.readOnlyRootFilesystem | bool | `true` |  |
 | backend.image.pullPolicy | string | `"IfNotPresent"` |  |
 | backend.image.repository | string | `"ghcr.io/fastgateway-dev/backend-v2"` |  |
-| backend.image.tag | string | `"v0.6.1"` |  |
+| backend.image.tag | string | `"v0.7.0"` |  |
 | backend.nodeSelector | object | `{}` |  |
 | backend.podAnnotations | object | `{}` |  |
 | backend.podDisruptionBudget.enabled | bool | `false` |  |
@@ -175,7 +175,7 @@ The chart creates a ClusterRole with permissions for:
 | frontend.containerSecurityContext.readOnlyRootFilesystem | bool | `false` |  |
 | frontend.image.pullPolicy | string | `"IfNotPresent"` |  |
 | frontend.image.repository | string | `"ghcr.io/fastgateway-dev/frontend-v2"` |  |
-| frontend.image.tag | string | `"v0.6.1"` |  |
+| frontend.image.tag | string | `"v0.7.0"` |  |
 | frontend.nodeSelector | object | `{}` |  |
 | frontend.podAnnotations | object | `{}` |  |
 | frontend.podDisruptionBudget.enabled | bool | `false` |  |
