@@ -2,6 +2,30 @@ apiVersion: v1
 entries:
   fastgateway:
   - apiVersion: v2
+    appVersion: 0.8.0
+    created: "2027-01-02T11:33:05.101805+07:00"
+    description: A Helm chart for FastGateway - Kubernetes Gateway API Management
+      Platform
+    digest: 64a0bbe535a4b19cd17351d6321ded5fcd8c86418d6e6f7aee3b58fa20a78233
+    home: https://fastgateway.dev
+    icon: https://raw.githubusercontent.com/fastgateway-dev/helm-chart/main/fastgateway/logo.png
+    keywords:
+    - gateway
+    - kubernetes
+    - envoy
+    - api-management
+    maintainers:
+    - name: zufardhiyaulhaq
+    name: fastgateway
+    sources:
+    - https://github.com/fastgateway-dev/helm-chart
+    - https://github.com/fastgateway-dev/backend-v2
+    - https://github.com/fastgateway-dev/frontend-v2
+    type: application
+    urls:
+    - fastgateway-1.7.0.tgz
+    version: 1.7.0
+  - apiVersion: v2
     appVersion: 0.7.0
     created: "2027-01-01T15:37:34.77022+07:00"
     description: A Helm chart for FastGateway - Kubernetes Gateway API Management
@@ -433,4 +457,4 @@ entries:
     urls:
     - fastgateway-0.1.0.tgz
     version: 0.1.0
-generated: "2027-01-01T15:37:34.735719+07:00"
+generated: "2027-01-02T11:33:05.100949+07:00"
